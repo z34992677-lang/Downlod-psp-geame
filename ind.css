@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+}
+@font-face {
+    font-family: "yekan";
+        src: url("font/yekan-font/B\ Koodak\ Bold_0.ttf");
+    font-weight: normal;
+    font-style: normal;
+}
+.photo{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    padding-top: 3px;
+}
+p{
+    font-family: "yekan";
+    padding: 5px;
+}
+
+h1{
+    text-align: center;
+}
+.art video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+video{
+    width: 600px;
+}
+img{
+    width: 500px;
+    height: 425px;
+    border-radius: 10px;
+}
+.tekken{
+    border: 1px solid red;
+    border-radius: 10px;
+    width: 500px;
+    height: 460px;
+}
+.tekken a{
+    font-family: "yekan";
+    position: relative;
+    right: 210px;
+}
+.tekken8{
+    border: 1px solid red ;
+    border-radius: 10px;
+    width: 500px;
+    height: 460px;
+}
+.tekken8 a{
+    font-family: "yekan";
+    position: relative;
+    right: 140px;
+    padding-left: 50px;
+}
